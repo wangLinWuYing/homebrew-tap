@@ -13,11 +13,14 @@ brew install --cask wangLinWuYing/tap/calendartodo
 
 # ActivityLogger — 菜单栏本地加密活动统计
 brew install --cask wangLinWuYing/tap/activitylogger
+
+# MarkWrite (墨写) — 中文长篇写作 Markdown 编辑器与整书 EPUB 导出
+brew install --cask wangLinWuYing/tap/markwrite
 ```
 
 Or tap first and install:
 
 ```bash
 brew tap wangLinWuYing/tap
-brew install --cask clipstack calendartodo activitylogger
+brew install --cask clipstack calendartodo activitylogger markwrite
 ```
