@@ -1,6 +1,6 @@
 cask "markwrite" do
-  version "4.4.0"
-  sha256 "71564824dbee63ca564959f49a7098212d62bbb4bc9a2cb3fdb36b221dcc8eae"
+  version "4.5.0"
+  sha256 "beb43f8133df6e274f06979db9f3d824f6b9b39f5e77ca08cdd7d0fcafb19c4d"
 
   url "https://github.com/wangLinWuYing/MarkWrite/releases/download/v#{version}/MarkWrite-v#{version}-universal.dmg"
   name "墨写"
