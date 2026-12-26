@@ -1,6 +1,6 @@
 cask "activitylogger" do
-  version "3.1.0"
-  sha256 "9dc2aa1cbfb97fcbe1d97bc16de634859eef4cb323f04f8c18daeea7d9004602"
+  version "3.2.0"
+  sha256 "98dac6ce3270cc700926c9e53a03f59233cb03f926052528b0f6b675eede46ef"
 
   url "https://github.com/wangLinWuYing/ActivityLogger/releases/download/v#{version}/ActivityLogger-v#{version}-macOS.zip"
   name "ActivityLogger"
