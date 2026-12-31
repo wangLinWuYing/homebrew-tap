@@ -1,6 +1,6 @@
 cask "calendartodo" do
-  version "3.3.2"
-  sha256 "4d7dc1044e1b9d74cab41354ffd9a6bef15c121dd28e7f6a680d2fd12ab68eaa"
+  version "3.5.0"
+  sha256 "343581c388d28c2725a0dd4eebb646549e67314fcc16c3758e6fda694be65a82"
 
   url "https://github.com/wangLinWuYing/CalendarTodo/releases/download/v#{version}/CalendarTodo-v#{version}.dmg"
   name "CalendarTodo"
