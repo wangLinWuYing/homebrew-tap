@@ -1,6 +1,6 @@
 cask "clipstack" do
-  version "2.4.0"
-  sha256 "5deb91fb8262837210d63a738fb16d4f4b13a925c96ddf527902544af66a0cf8"
+  version "2.5.1"
+  sha256 "8dce2c1e11c1cb77a612f5079d4aff7c9e94c408fec4e192fb59b31bca86ba61"
 
   url "https://github.com/wangLinWuYing/ClipStack/releases/download/v#{version}/ClipStack-v#{version}.dmg"
   name "ClipStack"
