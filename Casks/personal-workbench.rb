@@ -1,6 +1,6 @@
 cask "personal-workbench" do
-  version "0.15.0"
-  sha256 "f35b99ebd59e22e3a5cf69e7aebf052e10ee5cc964300a2da6f56600cd3c0f32"
+  version "0.16.0"
+  sha256 "0a4c265cd7f96d458d312547ac64292804173cf10e4dbd56c98d3371edc1c5d2"
 
   url "https://github.com/wangLinWuYing/personal-workbench/releases/download/v#{version}/Personal-Workbench-#{version}-arm64.dmg"
   name "Personal Workbench"
@@ -13,7 +13,9 @@ cask "personal-workbench" do
   app "Personal Workbench.app"
 
   zap trash: [
+    "~/Library/Application Support/com.wanglinwuying.personal-workbench",
     "~/Library/Application Support/com.personalworkbench.app",
+    "~/Library/Preferences/com.wanglinwuying.personal-workbench.plist",
     "~/Library/Preferences/com.personalworkbench.app.plist",
   ]
 end
