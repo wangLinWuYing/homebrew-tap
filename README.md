@@ -1,28 +1,31 @@
 # 素序 · SuSuite — Homebrew Tap
 
-Native, zero-dependency, local-first macOS apps by [@wangLinWuYing](https://github.com/wangLinWuYing).
+Open-source, free forever, local-first macOS personal productivity ecosystem (`1 + 4`) by [@wangLinWuYing](https://github.com/wangLinWuYing).
 
 Portal & Protocol: https://wanglinwuying.github.io/SuSuite/ · Overview: [SuSuite](https://github.com/wangLinWuYing/SuSuite)
 
 ## Install
 
 ```bash
-# ClipStack — 剪贴板历史管理
+# Personal Workbench — 素序工作台（生态中枢 · Apple Silicon）
+brew install --cask wangLinWuYing/tap/personal-workbench
+
+# ClipStack — 剪贴板历史、截图识字与美化、常用信息卡
 brew install --cask wangLinWuYing/tap/clipstack
 
-# CalendarTodo — 屏幕边缘日程与待办侧边栏
+# CalendarTodo — 屏幕边缘日程、农历节气、四档氛围音与素瓷日签小组件
 brew install --cask wangLinWuYing/tap/calendartodo
 
-# MarkWrite — 中文长篇写作 Markdown 编辑器与整书 EPUB 导出
+# MarkWrite — 墨写中文长篇写作、公众号排版、小红书切图与四色封面 EPUB
 brew install --cask wangLinWuYing/tap/markwrite
 
-# ActivityLogger — 菜单栏本地加密活动统计
+# ActivityLogger — 素时账本、52 周热力图与素瓷专注明信片
 brew install --cask wangLinWuYing/tap/activitylogger
 ```
 
-Or tap once and install all four:
+Or tap once and install the full `1 + 4` suite:
 
 ```bash
 brew tap wangLinWuYing/tap
-brew install --cask clipstack calendartodo markwrite activitylogger
+brew install --cask personal-workbench clipstack calendartodo markwrite activitylogger
 ```
